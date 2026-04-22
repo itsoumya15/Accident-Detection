@@ -1,0 +1,234 @@
+[
+    {
+        "lat": 12.9716,
+        "lng": 77.5946
+    },
+    {
+        "lat": 12.972,
+        "lng": 77.595
+    },
+    {
+        "lat": 12.969,
+        "lng": 77.59
+    },
+    {
+        "lat": 12.98,
+        "lng": 77.6
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 13.173435,
+        "longitude": 77.430061,
+        "risk": "High"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 13.186934,
+        "longitude": 77.427633,
+        "risk": "Medium"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 12.995721,
+        "longitude": 77.747361,
+        "risk": "High"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 12.961792,
+        "longitude": 77.464034,
+        "risk": "Low"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 13.19152,
+        "longitude": 77.786061,
+        "risk": "High"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 12.808268,
+        "longitude": 77.720022,
+        "risk": "Low"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 12.86247,
+        "longitude": 77.730239,
+        "risk": "High"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore, Karnataka, India",
+        "latitude": 12.888469,
+        "longitude": 77.408872,
+        "risk": "Medium"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 13.07847,
+        "longitude": 77.599824,
+        "risk": "High"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 12.998502,
+        "longitude": 77.546561,
+        "risk": "High"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 13.020129,
+        "longitude": 77.660914,
+        "risk": "Low"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 12.88255,
+        "longitude": 77.588816,
+        "risk": "High"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 12.886855,
+        "longitude": 77.611537,
+        "risk": "Medium"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 13.13944,
+        "longitude": 77.661696,
+        "risk": "Medium"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 12.920483,
+        "longitude": 77.493148,
+        "risk": "Low"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 13.005889,
+        "longitude": 77.655696,
+        "risk": "Low"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 13.000989,
+        "longitude": 77.694091,
+        "risk": "High"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 12.931746,
+        "longitude": 77.434536,
+        "risk": "High"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 13.08478,
+        "longitude": 77.770429,
+        "risk": "Medium"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 13.181662,
+        "longitude": 77.784845,
+        "risk": "Medium"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 12.999149,
+        "longitude": 77.590746,
+        "risk": "Low"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 12.804631,
+        "longitude": 77.674607,
+        "risk": "Low"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 12.947422,
+        "longitude": 77.76406,
+        "risk": "High"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 13.005452,
+        "longitude": 77.442559,
+        "risk": "Low"
+    },
+    {
+        "name": "Max",
+        "type": "Skid",
+        "location": "Bangalore ",
+        "latitude": 13.092086,
+        "longitude": 77.629749,
+        "risk": "Medium"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 13.18376,
+        "longitude": 77.784267,
+        "risk": "Low"
+    },
+    {
+        "name": "Max",
+        "type": "skid",
+        "location": "Bangalore",
+        "latitude": 13.047388,
+        "longitude": 77.72564,
+        "risk": "Low"
+    }
+]

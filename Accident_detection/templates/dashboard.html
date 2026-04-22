@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Accident Detection Dashboard</title>
+</head>
+<body>
+
+    <h2>🚗 Accident Detection Dashboard</h2>
+
+    <!-- Predict Accident Form -->
+    <form action="/predict" method="POST">
+
+        <label>Driver Name:</label><br>
+        <input type="text" name="name" placeholder="Enter driver name" required><br><br>
+
+        <label>Accident Type:</label><br>
+        <input type="text" name="type" placeholder="e.g. Collision, Skid" required><br><br>
+
+        <label>Location:</label><br>
+        <input type="text" name="location" placeholder="Enter location" required><br><br>
+
+        <button type="submit">🔍 Predict Accident</button>
+
+    </form>
+
+    <hr>
+
+    <!-- Optional info section -->
+    <h3>Features</h3>
+    <ul>
+        <li>✔ Accident Risk Prediction</li>
+        <li>✔ Google Map Location</li>
+        <li>✔ Emergency Advice</li>
+        <li>✔ Accident History (JSON)</li>
+    </ul>
+
+</body>
+</html>
