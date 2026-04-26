@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Accident Result</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        #map {
+            height: 500px;
+            width: 90%;
+            margin: auto;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #f4f4f4;
+            padding: 20px;
+            margin: 20px auto;
+            width: 60%;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        .legend {
+            background: white;
+            padding: 10px;
+            position: absolute;
+            bottom: 30px;
+            left: 30px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 5px gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2> Accident Prediction Result</h2>
+
+    <div class="card">
+        <p><b>Name:</b> {{ data.name }}</p>
+        <p><b>Type:</b> {{ data.type }}</p>
+        <p><b>Location:</b> {{ data.location }}</p>
+        <p><b>Risk:</b> {{ data.risk }}</p>
+        <p><b>Message:</b> {{ data.safety }}</p>
+        <p><b>Advice:</b> {{ data.advice }}</p>
+    </div>
+
+    <!-- Map -->
+    <div id="map"></div>
+
+    <!-- Legend -->
+    <div class="legend">
+        <p><span style="color:red;">●</span> High Risk</p>
+        <p><span style="color:orange;">●</span> Medium Risk</p>
+        <p><span style="color:green;">●</span> Low Risk</p>
+    </div>
+
+    <!-- Pass backend data -->
+    <script>
+        const accidentData = {{ accidents | tojson }};
+    </script>
+
+    <!-- Leaflet Map -->
+    <script>
+        const map = L.map('map').setView([12.9716, 77.5946], 12);
+
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '© OpenStreetMap'
+        }).addTo(map);
+
+        L.marker([{{ data.latitude }}, {{ data.longitude }}])
+            .addTo(map)
+            .bindPopup("Latest Accident")
+            .openPopup();
+
+        accidentData.forEach(point => {
+
+            let color;
+
+            if (point.risk === "High") color = "red";
+            else if (point.risk === "Medium") color = "orange";
+            else color = "green";
+
+            L.circle([point.latitude, point.longitude], {
+                color: color,
+                fillColor: color,
+                fillOpacity: 0.3,
+                radius: 300
+            }).addTo(map);
+
+        });
+    </script>
+
+</body>
+</html>
